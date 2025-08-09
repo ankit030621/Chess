@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Modern Chess Game</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+  
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1><i class="fas fa-chess"></i> MODERN CHESS</h1>
+            <p class="subtitle">Play against a friend or challenge yourself</p>
+        </header>
+        <div class="game-container">
+            <div class="board-section">
+                <div class="game-info">
+                    <div class="turn-indicator">
+                        <div class="turn-icon white-icon"><i class="fas fa-chess-king"></i></div>
+                        <span>Current turn: <span id="turn-indicator" class="highlight">White</span></span>
+                    </div>
+                    <div class="controls">
+                        <button class="btn" id="new-game">
+                            <i class="fas fa-plus-circle"></i> New Game
+                        </button>
+                        <button class="btn btn-secondary" id="undo-move">
+                            <i class="fas fa-undo"></i> Undo
+                        </button>
+                    </div>
+                </div>
+                
+                <div class="board-wrapper">
+                    <div class="coordinates coords-top">
+                        <span>A</span><span>B</span><span>C</span><span>D</span><span>E</span><span>F</span><span>G</span><span>H</span>
+                    </div>
+                    <div class="coordinates coords-bottom">
+                        <span>A</span><span>B</span><span>C</span><span>D</span><span>E</span><span>F</span><span>G</span><span>H</span>
+                    </div>
+                    <div class="coordinates coords-left">
+                        <span>8</span><span>7</span><span>6</span><span>5</span><span>4</span><span>3</span><span>2</span><span>1</span>
+                    </div>
+                    <div class="coordinates coords-right">
+                        <span>8</span><span>7</span><span>6</span><span>5</span><span>4</span><span>3</span><span>2</span><span>1</span>
+                    </div>
+                    
+                    <div class="chess-board" id="chess-board"></div>
+                </div>
+                
+                <div class="status-panel">
+                    <div class="status-message" id="status-message">Game in progress. White to move.</div>
+                    
+                    <div class="timer">
+                        <div class="timer-box">
+                            <div class="timer-label">WHITE TIME</div>
+                            <div class="timer-value">10:00</div>
+                        </div>
+                        <div class="timer-box">
+                            <div class="timer-label">BLACK TIME</div>
+                            <div class="timer-value">10:00</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="sidebar">
+                <div class="panel">
+                    <h3><i class="fas fa-chess-rook"></i> Captured Pieces</h3>
+                    <div class="captured-pieces">
+                        <div class="captured-section">
+                            <div class="captured-title">
+                                <div class="turn-icon white-icon"><i class="fas fa-crown"></i></div>
+                                <span>White Captured:</span>
+                            </div>
+                            <div class="captured-list" id="white-captured"></div>
+                        </div>
+                        
+                        <div class="captured-section">
+                            <div class="captured-title">
+                                <div class="turn-icon black-icon"><i class="fas fa-crown"></i></div>
+                                <span>Black Captured:</span>
+                            </div>
+                            <div class="captured-list" id="black-captured"></div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="panel">
+                    <h3><i class="fas fa-history"></i> Move History</h3>
+                    <div class="move-history">
+                        <div class="moves-list" id="moves-list"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+
+</body>
+</html>
